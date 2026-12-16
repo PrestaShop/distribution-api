@@ -5,22 +5,22 @@
       "prestashop_max": "8.2.9",
       "recommended": true,
       "autoupgrade_recommended": {
-        "last_version": "7.6.6",
+        "last_version": "7.6.7",
         "download": {
-          "link": "https://github.com/PrestaShop/autoupgrade/releases/download/v7.6.6/autoupgrade-v7.6.6.zip",
-          "md5": "6c94654ff21733352024d0b6fb296137"
+          "link": "https://github.com/PrestaShop/autoupgrade/releases/download/v7.6.7/autoupgrade-v7.6.7.zip",
+          "md5": "79961444b5dd0b7e2508a0bcb4230f18"
         }
       }
     },
     {
       "prestashop_min": "9.0.0",
-      "prestashop_max": "9.2.1",
+      "prestashop_max": "9.2.2",
       "recommended": false,
       "autoupgrade_recommended": {
-        "last_version": "7.6.6",
+        "last_version": "7.6.7",
         "download": {
-          "link": "https://github.com/PrestaShop/autoupgrade/releases/download/v7.6.6/autoupgrade-v7.6.6.zip",
-          "md5": "6c94654ff21733352024d0b6fb296137"
+          "link": "https://github.com/PrestaShop/autoupgrade/releases/download/v7.6.7/autoupgrade-v7.6.7.zip",
+          "md5": "79961444b5dd0b7e2508a0bcb4230f18"
         }
       }
     },
